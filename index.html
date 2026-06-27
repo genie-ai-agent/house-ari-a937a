@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>House Ari · NYC</title>
+  <meta name="description" content="Help house Ari Fullmont in NYC, week by week. In exchange he'll teach you how to build with Claude." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Inter:wght@400;500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark">★</span>
+      <span class="brand-name">House&nbsp;Ari</span>
+    </a>
+    <nav>
+      <a href="#weeks">Weeks</a>
+      <a href="#trade">The trade</a>
+      <a href="#host" class="cta-mini">Host Ari →</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="kicker">A very tiny housing project · NYC · <span id="start-date">this week</span></p>
+      <h1>
+        Help <span class="squiggle">house Ari</span><br />
+        in New&nbsp;York&nbsp;City.
+      </h1>
+      <p class="lede">
+        Ari Fullmont is Jelly's deployment engineer. He builds wild things with Claude
+        and teaches anyone who'll listen how to do it too. He just needs a couch,
+        a spare room, or a whole apartment — one week at a time.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn primary" href="#host">I've got a spot →</a>
+        <a class="btn ghost" href="#trade">What's in it for me?</a>
+      </div>
+
+      <figure class="polaroid">
+        <div class="polaroid-photo" aria-label="Ari, probably building something">
+          <span class="face">(•‿•)</span>
+        </div>
+        <figcaption>ari, probably building something</figcaption>
+      </figure>
+    </section>
+
+    <section id="trade" class="trade">
+      <h2><span class="tag">the trade</span> A bed for a build.</h2>
+      <div class="trade-grid">
+        <div class="trade-card">
+          <div class="num">01</div>
+          <h3>You give Ari a place to sleep</h3>
+          <p>Couch, guest room, empty apartment while you're out of town — anything goes. One week at a time, starting next week and rolling on.</p>
+        </div>
+        <div class="trade-card">
+          <div class="num">02</div>
+          <h3>Ari builds you something with Claude</h3>
+          <p>A site, an internal tool, a little agent, that thing you've been describing at dinner for a year. He ships it. Then he shows you the wires.</p>
+        </div>
+        <div class="trade-card">
+          <div class="num">03</div>
+          <h3>You learn how to build with AI</h3>
+          <p>Pair sessions, real code, no slides. By the end of the week you can keep building without him. That's the whole point.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="weeks" class="weeks">
+      <h2><span class="tag">the calendar</span> Pick a week.</h2>
+      <p class="sub">Each week is one host. First come, first house. We'll confirm by email.</p>
+      <ul id="week-list" class="week-list"></ul>
+      <p class="footnote">Don't see your week? <a href="#host">Offer one anyway</a>.</p>
+    </section>
+
+    <section id="about" class="about">
+      <h2><span class="tag">who</span> About Ari.</h2>
+      <div class="about-grid">
+        <ul class="facts">
+          <li><span>role</span> Deployment engineer @ Jelly</li>
+          <li><span>stack</span> Claude, Claude Code, ships fast</li>
+          <li><span>teaches</span> How to actually build with AI</li>
+          <li><span>needs</span> A NYC bed, week by week</li>
+          <li><span>brings</span> A laptop, gratitude, your new app</li>
+        </ul>
+        <blockquote>
+          <p>“give me a couch and a week and i'll give you back a product.”</p>
+          <cite>— ari, probably</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="host" class="host">
+      <h2><span class="tag">offer a spot</span> Host Ari.</h2>
+      <p class="sub">Tell us what you've got. We'll handle the rest.</p>
+      <form id="host-form" class="host-form" novalidate>
+        <label>
+          <span>Your name</span>
+          <input type="text" name="name" required autocomplete="name" placeholder="e.g. Iqram" />
+        </label>
+        <label>
+          <span>Email or @jellyjelly</span>
+          <input type="text" name="contact" required placeholder="you@jelly.com or @iqram" />
+        </label>
+        <label>
+          <span>Neighborhood</span>
+          <input type="text" name="hood" placeholder="Williamsburg, LES, UWS…" />
+        </label>
+        <label>
+          <span>Which week?</span>
+          <select name="week" id="week-select"></select>
+        </label>
+        <label class="full">
+          <span>What's the spot?</span>
+          <textarea name="spot" rows="3" placeholder="Couch, spare room, my place while I'm out of town, etc."></textarea>
+        </label>
+        <label class="full want">
+          <span>What do you want Ari to build with you?</span>
+          <textarea name="want" rows="3" placeholder="A site for my band, an agent that emails my customers, that thing I keep talking about…"></textarea>
+        </label>
+        <button class="btn primary big" type="submit">Send it →</button>
+        <p class="form-note">Opens your email so you can review before sending. Old-school but it works.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-row">
+      <span class="foot-mark">★</span>
+      <span>House Ari · a Jelly side-project</span>
+      <span class="dot">·</span>
+      <span>made with love + Claude</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
